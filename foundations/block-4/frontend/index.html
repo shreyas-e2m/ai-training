@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Block 4 — Hello World Full-Stack App</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="card">
+        <header class="card-header">
+          <span class="eyebrow">AI Training · Foundations · Block 4</span>
+          <span id="status-badge" class="badge badge-loading">Connecting…</span>
+        </header>
+
+        <h1>Hello World Full-Stack App</h1>
+        <p class="subtitle">
+          Frontend calls the FastAPI backend, which reads one row from Postgres.
+        </p>
+
+        <div class="greeting-box" aria-live="polite">
+          <span class="label">Database Message</span>
+          <p id="greeting-message" class="greeting-text">Loading row from database…</p>
+        </div>
+
+        <dl class="meta-grid">
+          <div class="meta-item">
+            <dt>Row ID</dt>
+            <dd id="greeting-id">—</dd>
+          </div>
+          <div class="meta-item">
+            <dt>Source</dt>
+            <dd id="greeting-source">—</dd>
+          </div>
+          <div class="meta-item meta-full">
+            <dt>Created At</dt>
+            <dd id="greeting-created-at">—</dd>
+          </div>
+          <div class="meta-item meta-full">
+            <dt>API Endpoint</dt>
+            <dd><code id="api-endpoint">—</code></dd>
+          </div>
+        </dl>
+
+        <p id="error-box" class="error-box" hidden></p>
+
+        <div class="actions">
+          <button id="refresh-btn" type="button">Re-fetch from Database</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="./config.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
