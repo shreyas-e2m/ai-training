@@ -10,10 +10,10 @@ A minimal full-stack app in `foundations/block-4/`:
 
 Update these after deploying:
 
-- **Frontend (Vercel):** `https://<your-vercel-project>.vercel.app`
-- **API (Railway):** `https://<your-railway-api>.up.railway.app`
-- **API Greeting Endpoint:** `https://<your-railway-api>.up.railway.app/api/greeting`
-- **API Health Endpoint:** `https://<your-railway-api>.up.railway.app/health`
+- **Frontend (Vercel):** `https://ai-training-frontend-ebgeq2i7b-a-d31d.vercel.app/`
+- **API (Railway):** `https://ai-training-production.up.railway.app/`
+- **API Greeting Endpoint:** `https://ai-training-production.up.railway.app/greeting`
+- **API Health Endpoint:** `https://ai-training-production.up.railway.app/health`
 
 ## Folder Structure
 
